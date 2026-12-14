@@ -1,0 +1,25 @@
+# ===== 密钥与敏感配置 =====
+.env
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+
+# ===== 运行产物 =====
+output/
+src/resume_crew/output/
+
+# ===== IDE =====
+.idea/
+.vscode/
+*.iml
+
+# ===== 临时/测试文件 =====
+test_ds.py
+*.log
+.DS_Store
